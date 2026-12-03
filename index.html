@@ -14,14 +14,13 @@
 </head>
 <body>
   <section id="abstract">
-    <p>This document describes how Web Content Accessibility Guidelines (WCAG) 2.2 [[WCAG22]] principles, guidelines, and success criteria can be applied to mobile applications, including native mobile apps, cross-platform mobile apps, hybrid mobile apps using web components, and mobile web apps. It provides informative guidance (guidance that is not normative and does not set requirements).</p>
+    <p>This document describes how Web Content Accessibility Guidelines (WCAG) 2.2 [[WCAG22]] principles, guidelines, and success criteria can be applied to mobile applications, including native mobile apps, cross-platform mobile apps, hybrid mobile apps using web components, and mobile web apps. It provides informative (non-normative) guidance that does not set requirements.</p>
 
   </section>
 
   <section id="sotd">
-    <p>This is a W3C Group Note on &quot;Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)&quot;. The purpose of this work is to build upon &quot;Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile&quot; [mobile-accessibility-mapping], but also to have a stronger focus on mobile applications and include changes made in WCAG 2.1 and 2.2.</p>
-<p>To comment, <a href="https://github.com/w3c/matf/issues/new">file an issue in the W3C MATF GitHub repository</a>. The Mobile Accessibility Task Force (MATF) requests that public comments be filed as new issues, one issue per discrete comment. It is free to create a GitHub account to file issues. If filing issues in GitHub is not feasible, email <a href="mailto:public-agwg-comments@w3.org?subject=WCAG2Mobile%20public%20comment">public-agwg-comments@w3.org</a> (<a href="https://lists.w3.org/Archives/Public/public-agwg-comments/">comment archive</a>).</p>
-<p>To view in-progress updates to the guidelines, see <a href="https://w3c.github.io/matf/">public editors’ draft</a>.</p>
+    <p>This is a W3C Group Note on &quot;Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)&quot;. The purpose of this work is to build upon &quot;Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile&quot; [mobile-accessibility-mapping], with a stronger focus on mobile applications and updated guidance reflecting changes made in WCAG 2.1 and 2.2.</p>
+<p>To comment, <a href="https://github.com/w3c/matf/issues/new">file an issue in the W3C MATF GitHub repository</a>. Create separate GitHub issues for each comment, rather than commenting on multiple topics in a single issue. It is free to create a GitHub account to file issues. If filing issues in GitHub is not feasible, email <a href="mailto:public-agwg-comments@w3.org?subject=WCAG2Mobile%20public%20comment">public-agwg-comments@w3.org</a> (<a href="https://lists.w3.org/Archives/Public/public-agwg-comments/">comment archive</a>).</p>
 
   </section>
 
@@ -40,78 +39,65 @@
 <li>3.3.7 Redundant Entry (A), to reduce the amount of repetitive typing.</li>
 </ul>
 <p>In January 2024, MATF regrouped and welcomed new participants to work on updated guidance for applying WCAG 2.2 to mobile applications.</p>
-<p>This current document, “Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)” maps directly to the W3C supporting document, Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT) [[wcag2ict-22]], which was published as a Group Note in December 2025, describing how WCAG 2.2 could be applied to non-web documents and software.</p>
+<p>This document, “Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile)” maps directly to &quot;Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT)&quot; [[wcag2ict-22]], a Group Note published in December 2025 that describes how WCAG 2.2 could be applied to non-web documents and software.</p>
 <p>The intention of MATF is to publish WCAG2Mobile as a <a href="https://www.w3.org/standards/types/#x2-5-2-group-note">Group Note</a>, just like WCAG2ICT.</p>
 <p>WCAG2ICT is organized to mirror the principle, guideline and success criterion structure of WCAG; this model is also used in WCAG2Mobile. WCAG2ICT clarifies when and how WCAG Level A and Level AA success criteria could be applied to non-web documents and software; WCAG2Mobile narrows the scope of this work to mobile applications.</p>
 <p>For information on related work, see <a href="https://www.w3.org/WAI/standards-guidelines/mobile/">Mobile Accessibility at W3C</a>.</p>
 
     <h3>Guidance in this document</h3>
-<p>This document provides informative guidance (guidance that is not <a href="https://www.w3.org/TR/WCAG22/#dfn-normative">normative</a> and that does not set requirements) with regard to the interpretation and application of Web Content Accessibility Guidelines (WCAG) to mobile applications. Specifically, this document provides informative guidance on applying WCAG 2.2 Level A and AA success criteria to mobile applications, including native mobile apps, cross-platform mobile apps, hybrid mobile apps using web components, and mobile web apps.</p>
-<h4>Interpretation of Web Terminology in a Mobile Context</h4>
-<p>When certain Web-specific terms or phrases like “web page(s)” were used in success criteria, those were replaced with mobile terms or phrases like “page(s)”. Additional notes were also provided to explain the terminology replacements.</p>
-<p>A small number of success criteria are written to apply to “a set of web pages” or “multiple web pages” and depend upon all pages in the set to share some characteristic or behavior. Since the unit of conformance in WCAG 2 is a single web page, the task force agreed that the equivalent unit of conformance for mobile applications is a single page within the application. It follows that an equivalent unit of evaluation for a “set of web pages” would be a “set of pages”, not — as previously interpreted in WCAG2ICT — as a “set of software”. These terms are defined in the <a href="#key-terms">Key Terms</a> section of this document. See “set of pages” to determine when a group of pages in a mobile application is considered a set.</p>
-<p>The glossary terms were also reviewed and most of them applied to mobile applications, as written. Some applied with additional notes or edits (largely related to phrases like “Web page(s)”), and a small number of terms were only used in Level AAA success criteria, which are not addressed by WCAG2Mobile at this time.</p>
+<p>This document describes how Web Content Accessibility Guidelines (WCAG) 2.2 principles, guidelines, and success criteria can be interpreted and applied to mobile applications, including native mobile apps, cross-platform mobile apps, hybrid mobile apps using web components, and mobile web apps. It provides informative (non-<a href="https://www.w3.org/TR/WCAG22/#dfn-normative">normative</a>) guidance that does not set requirements.</p>
+<h4>Interpretation of web terminology in a mobile context</h4>
+<p>Where WCAG success criteria use web-specific terms or phrases such as “web page(s)”, this document provides equivalent terminology for mobile applications, such as “page(s)”. It also provides notes to explain the terminology replacements.</p>
+<p>Some success criteria are written to apply to “a set of web pages” or “multiple web pages”. These criteria require the pages in the set to share some characteristic or behavior. Since the unit of conformance in WCAG 2 is a single web page, the Mobile Accessibility Task Force agreed that the equivalent unit of conformance for mobile applications is a single page within the application. It follows that an equivalent unit of evaluation for a “set of web pages” would be a “set of pages”, not — as previously interpreted in WCAG2ICT — as a “set of software”. These terms are defined in the <a href="#key-terms">Key terms</a> section of this document. See “set of pages” to determine when a group of pages in a mobile application is considered a set.</p>
+<p>The glossary terms were also reviewed and most of them applied to mobile applications, as written. Some applied with additional notes or edits (largely related to phrases like “web page(s)”), and a small number of terms were only used in Level AAA success criteria, which are not addressed by WCAG2Mobile at this time.</p>
 
     <h3>Excluded from scope</h3>
-<p>The following are out of scope for this document:</p>
+<p>The following are out of scope for this document.
+WCAG2Mobile does not:</p>
 <ul>
-<li>This document does not name every operating system to which the guidance may apply; Android and iOS/iPadOS account for the large majority of mobile interactions, the guidance is written primarily with these platforms in mind.</li>
-<li>This document provides guidance specifically for mobile applications on phones and tablets; it does not include guidance for other types of mobile devices such as wearables and laptops.</li>
-<li>This document does not propose changes to WCAG 2 or its supporting documents; it does not include interpretations for implementing WCAG 2 in web technologies.</li>
-<li>This document is not sufficient by itself to ensure accessibility in mobile applications — as a web standard, WCAG does not fully cover all accessibility requirements for non-user interface aspects of platform software, user interface components as individual items, or closed functionality (where there is no assistive technology to communicate programmatic information).</li>
-<li>This document does not comment on hardware aspects of products, because the basic constructs on which WCAG 2 is built do not apply to these.</li>
-<li>This document does not comment on WCAG Level AAA success criteria.</li>
-<li>This document does not provide supporting techniques for implementing WCAG 2 in mobile applications.</li>
-<li>This document is purely an informative note about mobile applications, not a standard, so it does not describe how mobile applications should conform to it.</li>
+<li>name every operating system to which the guidance may apply; the guidance is written primarily with Android and iOS/iPadOS in mind, which account for the large majority of mobile interactions</li>
+<li>include guidance for other types of mobile devices such as wearables and laptops; it provides guidance specifically for mobile applications on phones and tablets</li>
+<li>propose changes to WCAG 2 or its supporting documents, or include interpretations for implementing WCAG 2 in web technologies</li>
+<li>provide sufficient guidance on its own to ensure accessibility in mobile applications — as a web standard, WCAG does not fully cover all accessibility requirements for non-user interface aspects of platform software, user interface components as individual items, or closed functionality (where there is no assistive technology to communicate programmatic information)</li>
+<li>comment on hardware aspects of products, because the basic constructs on which WCAG 2 is built do not apply to these</li>
+<li>comment on WCAG Level AAA success criteria</li>
+<li>provide supporting techniques for implementing WCAG 2 in mobile applications</li>
+<li>describe how mobile applications should conform to it; it is purely an informative note about mobile applications, not a standard</li>
 </ul>
 
     <h3>Document overview</h3>
-<p>This document includes text quoted from the WCAG 2.2 principles, guidelines, success criteria, and glossary definitions  without any changes. This document also includes text quoted from the WCAG2ICT document. The guidance provided by this document for each principle, guideline, success criterion, and definition is preceded by a heading beginning with “Applying…”.</p>
+<p>This document reproduces text from WCAG 2.2 principles, guidelines, success criteria, and glossary definitions without any changes.</p>
+<p>It also includes text quoted from WCAG2ICT guidance.</p>
+<p>WCAG2Mobile's own guidance on applying each principle, guideline, success criterion, or definition from WCAG2ICT to mobile applications appears under a heading beginning with “Applying …”.</p>
 
     <h3>Document conventions</h3>
 <p>The following stylistic conventions are used in this document:</p>
 <ul>
-<li>Quotes from WCAG 2.2 are in <code>&lt;details&gt;</code> elements and visually styled with a border, and immediately follow the heading for the principle, guideline, or success criterion.</li>
-<li>Quotes from WCAG2ICT 2.2 are in <code>&lt;details&gt;</code> elements and visually styled with a border, and immediately follow the WCAG quote.</li>
+<li>Quotes from WCAG 2.2 immediately follow the heading for the principle, guideline, or success criterion. They are marked up with <code>&lt;details&gt;</code> elements and visually styled with a border.</li>
+<li>Quotes from WCAG2ICT 2.2 immediately follow the WCAG quote. They are marked up with <code>&lt;details&gt;</code> elements and visually styled with a border.</li>
 <li>Additional guidance provided by this document begins with the phrase “Applying” and has no special visual styling.</li>
-<li>In headings the term “Success Criterion” has been shortened to “SC” for brevity.</li>
-<li>Replacement text that is presented to show how an SC would read as modified by the advice in this document are in <code>&lt;ins&gt;</code> elements that are visually styled as bold green text with a dotted underline.</li>
+<li>In headings, the term “Success Criterion” has been shortened to “SC” for brevity.</li>
+<li>Replacement text that is presented to show how an SC would read as modified by the advice in this document is in <code>&lt;ins&gt;</code> elements that are visually styled as bold green text with a dotted underline.</li>
 <li>Notes are slightly inset and begin with the phrase “NOTE”; each note is in its own inset box styled in pale green with a darker green line on the left side of the box.</li>
 <li>References to glossary items from WCAG 2 are presented in <code>&lt;cite&gt;</code> elements that are visually styled as ordinary text with a dotted underline, and contain title attributes noting these are WCAG definitions — when mouse or keyboard focus is placed over them, they turn blue with a yellow background.</li>
 <li>References to glossary items in this document are presented in <code>&lt;cite&gt;</code> elements that are visually styled as ordinary text with a dark gray underline.</li>
-<li>Hereafter, the short title “WCAG2Mobile” is used to reference this document.</li>
+<li>After the first reference to the full title, the short title “WCAG2Mobile” is used to reference this document.</li>
 </ul>
 
-    <h3>Comparison with the 2015 Mobile Accessibility Working Draft Note</h3>
-<p>In this Draft Note, most of the existing sections have undergone significant review and updates. The current Draft has been restructured to align with WCAG2ICT rather than continue with the structure and format of the 2015 Mobile Accessibility Mapping document.</p>
-<p>With this perspective in mind, the following list highlights where this current document differs from the 2015 Mobile Accessibility Mapping document to apply all success criteria of WCAG 2.0, WCAG 2.1, WCAG 2.2, and acknowledge the change to 4.1.1 Parsing to mobile applications:</p>
+    <h3>Comparison with the previous version</h3>
+<p>Most of the existing sections have undergone significant review and updates.</p>
+<h4>Scope and structure</h4>
+<p>This document now:</p>
 <ul>
-<li>New Background section to explain the changes in scope for the current document</li>
-<li>Modifications to key terms introduced by WCAG:
-<ul>
-<li><a href="#content">content</a></li>
-<li><a href="#change-of-context">change of context</a></li>
-<li><a href="#keyboard-interface">keyboard interface</a></li>
-<li><a href="#user-agent">user agent</a></li>
-<li><a href="#user-interface-component">user interface component</a></li>
+<li>follows the structure of WCAG2ICT</li>
+<li>includes a new “Background” section explaining the changes in scope</li>
+<li>includes guidance on all WCAG 2.2 Level A and AA success criteria, rather than focusing primarily on those particularly relevant to mobile phone usage</li>
+<li>acknowledges the change to SC 4.1.1 Parsing to mobile applications</li>
+<li>provides additional terminology and interpretations for mobile applications</li>
 </ul>
-</li>
-<li>Modifications to key terms introduced by WCAG2ICT:
-<ul>
-<li><a href="#platform-software">platform software</a></li>
-<li><a href="#software">software</a></li>
-</ul>
-</li>
-<li>New key terms introduced by WCAG2Mobile:
-<ul>
-<li><a href="#application-software">application software</a></li>
-<li><a href="#page">page</a></li>
-<li><a href="#set-of-pages">set of pages</a></li>
-</ul>
-</li>
-<li>Inclusion of all WCAG 2.2 Level A and AA success criteria and not just those specifically affected by mobile phone usage.</li>
-</ul>
-<p>The prior 2015 Mobile Working Draft Note included specific guidance on the following WCAG 2.0 success criteria for mobile, primarily for a mobile web context:</p>
+<h4>Success criteria covered</h4>
+<h5>WCAG 2.0</h5>
+<p>The previous version included specific guidance on the following WCAG 2.0 success criteria, primarily in a mobile web context:</p>
 <ul>
 <li>Success Criterion 1.4.3 Contrast (Minimum) (Level AA)</li>
 <li>Success Criterion 1.4.4 Resize Text (Level AA)</li>
@@ -121,14 +107,15 @@
 <li>Success Criterion 2.4.3 Focus Order (Level A)</li>
 <li>Success Criterion 2.4.4 Link Purpose (In Context) (Level A)</li>
 <li>Success Criterion 2.4.7 Focus Visible (Level AA)</li>
-<li>Success Criterion 2.4.9 Link Purpose (Link Only) (Level AA)</li>
+<li>Success Criterion 2.4.9 Link Purpose (Link Only) (Level AAA)</li>
 <li>Success Criterion 3.2.3 Consistent Navigation (Level AA)</li>
 <li>Success Criterion 3.2.4 Consistent Identification (Level AA)</li>
 <li>Success Criterion 3.3.2 Labels or Instructions (Level A)</li>
 <li>Success Criterion 3.3.5 Help (Level AAA)</li>
 </ul>
-<p>Supporting documentation in the Mobile Mapping Appendix included <a href="https://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/">WCAG 2.0 Techniques that Apply to Mobile</a> to address mobile web use cases for the rest of the WCAG 2.0 success criteria at Level A, Level AA, and Level AAA, as they were available in 2015 when the webpage was published. However, most listed techniques have limited application to native mobile applications and cross-platform frameworks like Flutter and React Native.</p>
-<p>This document includes all the relevant WCAG 2.1 Level A and AA success criteria and guidelines:</p>
+<p>The supporting document, <a href="https://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/">WCAG 2.0 Techniques that Apply to Mobile</a> addressed mobile web use cases for the rest of the WCAG 2.0 success criteria at Level A, Level AA, and Level AAA, as they were available in 2015 when the webpage was published. However, most listed techniques have limited application to native mobile applications and cross-platform frameworks like Flutter and React Native.</p>
+<h5>WCAG 2.1</h5>
+<p>This document includes all the relevant success criteria and guidelines in WCAG 2.1 Level A and Level AA:</p>
 <ul>
 <li>Success Criterion 1.3.4 Orientation</li>
 <li>Success Criterion 1.3.5 Identify Input Purpose</li>
@@ -143,7 +130,8 @@
 <li>Success Criterion 2.5.4 Motion Actuation</li>
 <li>Success Criterion 4.1.3 Status Messages</li>
 </ul>
-<p>This document includes all the relevant WCAG 2.2 Level A and AA success criteria:</p>
+<h5>WCAG 2.2</h5>
+<p>This document includes all the relevant success criteria in WCAG 2.2 Level A and Level AA:</p>
 <ul>
 <li>Success Criterion 2.4.11 Focus Not Obscured (Minimum)</li>
 <li>Success Criterion 2.5.7 Dragging Movements</li>
@@ -151,11 +139,31 @@
 <li>Success Criterion 3.2.6 Consistent Help</li>
 <li>Success Criterion 3.3.7 Redundant Entry</li>
 <li>Success Criterion 3.3.8 Accessible Authentication (Minimum)</li>
-<li>Obsolete and Removed WCAG 2.2 success criteria that have errata for WCAG 2.0 and 2.1 — e.g., Success Criterion 4.1.1 Parsing</li>
 </ul>
-<p>New terms:</p>
+<p>This document also addresses obsolete and removed success criteria, such as Success Criterion 4.1.1 Parsing, which was removed from WCAG 2.2 and marked as obsolete in WCAG 2.0 and 2.1.</p>
+<h4>Changes to terminology and definitions</h4>
+<p>This document includes modifications to existing terms and introduces terms specific to mobile applications.</p>
+<h5>Modified terms from WCAG</h5>
 <ul>
-<li>Added to Glossary from WCAG 2.1 and 2.2 (<strong>Note:</strong> Glossary items used only in AAA Success Criteria have not been included in this current edition):
+<li><a href="#content">content</a></li>
+<li><a href="#change-of-context">change of context</a></li>
+<li><a href="#keyboard-interface">keyboard interface</a></li>
+<li><a href="#user-agent">user agent</a></li>
+<li><a href="#user-interface-component">user interface component</a></li>
+</ul>
+<h5>Modified terms from WCAG2ICT</h5>
+<ul>
+<li><a href="#platform-software">platform software</a></li>
+<li><a href="#software">software</a></li>
+</ul>
+<h5>New terms introduced by WCAG2Mobile</h5>
+<ul>
+<li><a href="#application-software">application software</a></li>
+<li><a href="#page">page</a></li>
+<li><a href="#set-of-pages">set of pages</a></li>
+</ul>
+<h4>Additional glossary terms</h4>
+<h5>Terms from WCAG 2.1 and 2.2</h5>
 <ul>
 <li>dragging movements</li>
 <li>encloses</li>
@@ -167,19 +175,18 @@
 <li>state</li>
 <li>status message</li>
 </ul>
-</li>
-<li>Added to Glossary from WCAG2ICT for any context:
+<p><strong>Note:</strong> Glossary items used only in AAA Success Criteria are not currently included in this document.</p>
+<h5>Terms from WCAG2ICT for any context</h5>
 <ul>
 <li>cognitive function test</li>
-<li>css pixel</li>
+<li>CSS pixel</li>
 <li>down event</li>
 <li>keyboard shortcut</li>
 <li>style property</li>
 <li>target</li>
 <li>up event</li>
 </ul>
-</li>
-<li>Added to Glossary from WCAG2ICT for mobile context:
+<h5>Terms from WCAG2ICT for the mobile context</h5>
 <ul>
 <li>change of context</li>
 <li>dragging movements</li>
@@ -187,8 +194,6 @@
 <li>large scale</li>
 <li>user agent</li>
 <li>user interface component</li>
-</ul>
-</li>
 </ul>
 <p>
       <div class="note wcag2mobile">
@@ -200,7 +205,7 @@
   </section>
 
   <section id="key-terms">
-    <h2>Key Terms</h2>
+    <h2>Key terms</h2>
 <p>WCAG2Mobile defines key glossary terms to refine the broader scope for mobile applications. It introduces terms that do not exist in WCAG2ICT or WCAG but are important to define for a mobile application context.</p>
 <p>“<a href="#content">Content</a>” and “<a href="#user-agent">user agent</a>” are glossary terms from WCAG 2 that need to be interpreted significantly differently when applied to mobile applications. Similar to WCAG2ICT, the term “user agent” has a more limited meaning when applied to mobile applications. WCAG 2 assumes content is presented by a separate user agent, typically a web browser, which also exposes the content to assistive technologies. Application software, such as native mobile apps and cross-platform mobile apps, present their own content, and assistive technologies obtain programmatic information through the accessibility services of the platform software. In WCAG2Mobile, “user agent” therefore refers only to separate software that retrieves and presents web content, such as a mobile web browser; web content presented within application software through an embedded web view is treated as software. Where success criteria refer to functionality provided by the user agent, in mobile applications that functionality is typically provided by the platform software; in those cases the guidance reads “user agent” as “user agent or platform software”.</p>
 <p>The layers involved in mobile applications are shown in <a href="#figure1">Figure 1</a>. The lowest layer is the hardware, consisting of the device. The <a href="#platform-software">platform software</a>⁠ operates on the hardware and provides services used by <a href="#software">software⁠</a> running on the device, including the accessibility interface. Software consists of <a href="#application-software">application software</a>, such as native apps and cross-platform apps, and <a href="#user-agent">user agents</a>, such as embedded web views and mobile web browsers. Software presents content and exposes semantic information through the accessibility interface, which assistive technologies use to obtain that information and perform user actions. Users interact with content either directly or through assistive technologies.</p>
@@ -562,7 +567,7 @@ A part of the <a href="#content">content</a> that is perceived by users as a sin
   </section>
 
   <section id="comments">
-    <h2>Comments by Principle, Guideline and Success Criterion</h2>
+    <h2>Comments by principle, guideline and success criterion</h2>
 <p>The sections that follow are organized according to the principles, guidelines and success criteria from WCAG 2.2. The text of each principle, guideline and success criterion from WCAG 2.2 is provided as quoted text. Following that, the WCAG2ICT guidance is provided as quoted text. Next, the WCAG2Mobile guidance itself is provided.</p>
 <p>
       <div class="note wcag2mobile">
